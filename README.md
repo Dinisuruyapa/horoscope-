@@ -89,15 +89,6 @@ Every prediction period is given with explicit maha/antardasha **date ranges**.
 
 ---
 
-## 🌐 Hosting on GitHub Pages
-
-1. Create a new **public** repository on GitHub.
-2. Upload all files (`index.html`, `assets/`, `.nojekyll`, `README.md`) to the repository **root**.
-3. Go to **Settings → Pages**.
-4. Under *Build and deployment*, choose **Deploy from a branch**, branch `main`, folder `/ (root)`.
-5. After a minute, the site is live at:
-   `https://<your-username>.github.io/<repository-name>/`
-
 ---
 
 ## 🛠️ Tech Stack
